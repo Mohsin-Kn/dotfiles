@@ -1,0 +1,1 @@
+/home/mohsin/dotfiles/.zshrc
